@@ -4,14 +4,14 @@
 
 In the file model.py add the following class at the bottom
 ```python
-# Documentation
+#Documentation
 class CompGCN_XXXX(CompGCNBase):  
 	#XXXX = Name of Score-function
    def __init__(self, edge_index, edge_type, parameters=None):  
       super(self.__class__, self).__init__(edge_index, edge_type, params.num_rel, parameters)  
 
    
-   # Documentation
+   #Documentation
    def forward(self, sub,rel):  
       sub_emb, rel_emb, all_ent = self.forward_base(sub, rel, self.drop, 
 	  #sub_emb = h
