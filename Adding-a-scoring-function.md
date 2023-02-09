@@ -38,7 +38,7 @@ def add_model(self, model, score_func):
    elif model_name.lower()    == 'compgcn_conve':    model = CompGCN_ConvE(self.edge_index, self.edge_type, params=self.p)  
    elif model_name.lower() == 'compgcn_convkd':    model = CompGCN_ConvKD(self.edge_index, self.edge_type, params=self.p)  
    """
-   He we can add our Model with the score-function
+   Here we can add our Model with the score-function
    Where XXXX is the name of our score-function
    """
    elif model_name.lower() =='compgcn_XXXX':    model = CompGCN_XXXX(self.edge_index, self.edge_type, params=self.p)  
