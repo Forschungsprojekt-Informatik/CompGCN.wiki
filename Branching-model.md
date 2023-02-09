@@ -1,2 +1,3 @@
 - For every task you work on create an own branch 
 - After completing the task merge it into the development branch
+- Additionally please provide in a few sentences some documentation on what you have done
