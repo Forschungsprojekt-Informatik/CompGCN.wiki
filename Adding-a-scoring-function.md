@@ -13,7 +13,7 @@ class CompGCN_XXXX(CompGCNBase):
    
    #Documentation
    def forward(self, sub,rel):  
-      sub_emb, rel_emb, all_ent = self.forward_base(sub, rel, self.drop, 
+      sub_emb, rel_emb, all_ent = self.forward_base(sub, rel, self.drop)
 	  #sub_emb = h
 	  #rel_emb = r
 	  #output: should be the size of [all_ent.size, 1]
