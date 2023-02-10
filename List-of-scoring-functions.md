@@ -50,7 +50,7 @@ Based on the approach of structured embedding, this approach assigns each triple
 Same vector space approach as SE and SME, but uses matrices isntead of vectors as entity representation. It was proposed for relationsship prediction and executed on natural language dataset to predict verbs between subject and object. [Paper](https://proceedings.neurips.cc/paper/2012/file/0a1bf96b7165e962e90cb14648c9462d-Paper.pdf)
 
 # TransE
-Given a training set S of triplets $(h, r, t)$, with $h,t$ being entities and $r$ a relation, this model bases on the idea that roughly $h+r=t$ holds true if $(h,r,t)$ holds, and $h+r$ should be far away otherwise. This comes form the idea that $t$ should be a nearest neighbor of $h+r$. The $r$-labeled embeddings correspond to a translation of the emebddings. 
+Given a training set S of triplets $(h, r, t)$, with $h,t$ being entities and $r$ a relation, this model bases on the idea that roughly $h+r=t$ holds true if $(h,r,t)$ holds, and $h+r$ should be far away otherwise. This comes form the idea that $t$ should be a nearest neighbor of $h+r$. The $r$-labeled embeddings correspond to a translation of the emebddings. [Paper](https://proceedings.neurips.cc/paper/2013/file/1cecc7a77928ca8133fa24680a88d2f9-Paper.pdf) [Code](https://github.com/thunlp/OpenKE/blob/OpenKE-PyTorch/openke/module/model/TransE.py)
 
 # DistMult
 //TODO
