@@ -21,7 +21,7 @@ class CompGCN_XXXX(CompGCNBase):
 ```
 
 In this class you can add your Score-function in def forward() function.
-It is importen to note that output tensor should be a list of percentages of a node beeing the correkt relation.
+It is important to note that output tensor should be a list of percentages of a node being the correct relation.
 
 ## Step 2) add your Model in run.py
 Then if you want to train your model / score-function. You have to add your model / score-function, in the function add_model() in the file run.py as follows:
@@ -50,5 +50,5 @@ def add_model(self, model, score_func):
 
 ## Step 3) Run your Model
 ```python
-run.exe -score_func XXXX -init_dim 100 -data codex_s
+run.py -score_func XXXX -init_dim 100 -data codex_s
 ```
