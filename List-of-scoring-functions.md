@@ -42,7 +42,7 @@ This model takes the structure of relational data ito account and bases on colle
 
 # Structured Embeddings (SE)
 This model uses a $d$-dimensional vector space to assign each entity in the domain a vector $E_i \in \mathbb{R}^d$. With this each relation type is assigned a similarity value with the similarity function $S_k(E_i,E_j)$. 
-Paper: "Learning Structured Embeddings of Knowledge Bases". AAAI 2011. 
+Paper: Learning Structured Embeddings of Knowledge Bases". AAAI 2011. 
 
 # Semantic Matching Energy [SME (linear, bilinear)]
 Based on the approach of structured embedding, this approach assigns each triplet $(h,r,t)$ a *semantic matching energy* value. This value is computed by a parametrized function $\Epsilon$, where each symbol is mapped to their embedding and then combined in a structural fashion. 
