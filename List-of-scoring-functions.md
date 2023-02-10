@@ -1,5 +1,4 @@
 # List of different scoring function for Link Prediction Tasks
-This document aims to provide a thorough, but not necessarily complete, overview over possible scoring function for link prediction in knowledge graphs.
 
 A scoring function f(h,r,t) estimates the plausability of a fact (h,r,t) in a knowledge graph.
 
