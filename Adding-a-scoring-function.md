@@ -49,6 +49,6 @@ def add_model(self, model, score_func):
 ```
 
 ## Step 3) Run your Model
-```python
-run.py -score_func XXXX -init_dim 100 -data codex_s
+```cmd
+python run.py -score_func XXXX -init_dim 100 -data codex-s
 ```
