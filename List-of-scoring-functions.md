@@ -31,23 +31,26 @@ Our list:
 16. ConvR
 17. VR-GCN
 
+[List of multiple scoring functions](https://github.com/xinguoxia/KGE)
+[Python implementation of a few functions](https://github.com/thunlp/OpenKE/tree/OpenKE-PyTorch/openke/module/model)
+
 # Unstructured
 Basically the same as TransE, but without translations and all data is considered mono-relational.
 
 # RESCAL
-This model takes the structure of relational data ito account and bases on collective matrix factorization. Data is modelled with triplets $(subject, predicate, object)$, inside a three-way tensor $X$ and each slice $X_k$ is factorized with $X_k = AR_k A^T$ for $k=1,...,m$. $A$ contains the latent-component representatin of the entities in the domain and $R_k$ models the interactions of these components in the $k$-th predicate.
+This model takes the structure of relational data ito account and bases on collective matrix factorization. Data is modelled with triplets $(subject, predicate, object)$, inside a three-way tensor $X$ and each slice $X_k$ is factorized with $X_k = AR_k A^T$ for $k=1,...,m$. $A$ contains the latent-component representatin of the entities in the domain and $R_k$ models the interactions of these components in the $k$-th predicate. [Paper](https://icml.cc/2011/papers/438_icmlpaper.pdf) [Code](https://github.com/thunlp/OpenKE/blob/OpenKE-PyTorch/openke/module/model/RESCAL.py)
 
 # Structured Embeddings (SE)
-This model uses a $d$-dimensional vector space to assign each entity in the domain a vector $E_i \in \mathbb{R}^d$. With this each relation type is assigned a similarity value with the similarity function $S_k(E_i,E_j)$.
+This model uses a $d$-dimensional vector space to assign each entity in the domain a vector $E_i \in \mathbb{R}^d$. With this each relation type is assigned a similarity value with the similarity function $S_k(E_i,E_j)$. Paper: "Learning Structured Embeddings of Knowledge Bases". AAAI 2011. 
 
 # Semantic Matching Energy [SME (linear, bilinear)]
-Based on the approach of structured embedding, this approach assigns each triplet $(h,r,t)$ a *semantic matching energy* value. This value is computed by a parametrized function $\Epsilon$, where each symbol is mapped to their embedding and then combined in a structural fashion.
+Based on the approach of structured embedding, this approach assigns each triplet $(h,r,t)$ a *semantic matching energy* value. This value is computed by a parametrized function $\Epsilon$, where each symbol is mapped to their embedding and then combined in a structural fashion. 
 
 # Latent factor model (LFM)
-Same vector space approach as SE and SME, but uses matrices isntead of vectors as entity representation. It was proposed for relationsship prediction and executed on natural language dataset to predict verbs between subject and object.
+Same vector space approach as SE and SME, but uses matrices isntead of vectors as entity representation. It was proposed for relationsship prediction and executed on natural language dataset to predict verbs between subject and object. [Paper](https://proceedings.neurips.cc/paper/2012/file/0a1bf96b7165e962e90cb14648c9462d-Paper.pdf)
 
 # TransE
-Given a training set S of triplets $(h, r, t)$, with $h,t$ being entities and $r$ a relation, this model bases on the idea that roughly $h+r=t$ holds true if $(h,r,t)$ holds, and $h+r$ should be far away otherwise. This comes form the idea that $t$ should be a nearest neighbor of $h+r$. The $r$-labeled embeddings correspond to a translation of the emebddings.
+Given a training set S of triplets $(h, r, t)$, with $h,t$ being entities and $r$ a relation, this model bases on the idea that roughly $h+r=t$ holds true if $(h,r,t)$ holds, and $h+r$ should be far away otherwise. This comes form the idea that $t$ should be a nearest neighbor of $h+r$. The $r$-labeled embeddings correspond to a translation of the emebddings. 
 
 # DistMult
 //TODO
