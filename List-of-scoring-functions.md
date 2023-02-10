@@ -41,7 +41,8 @@ Basically the same as TransE, but without translations and all data is considere
 This model takes the structure of relational data ito account and bases on collective matrix factorization. Data is modelled with triplets $(subject, predicate, object)$, inside a three-way tensor $X$ and each slice $X_k$ is factorized with $X_k = AR_k A^T$ for $k=1,...,m$. $A$ contains the latent-component representatin of the entities in the domain and $R_k$ models the interactions of these components in the $k$-th predicate. [Paper](https://icml.cc/2011/papers/438_icmlpaper.pdf) [Code](https://github.com/thunlp/OpenKE/blob/OpenKE-PyTorch/openke/module/model/RESCAL.py)
 
 # Structured Embeddings (SE)
-This model uses a $d$-dimensional vector space to assign each entity in the domain a vector $E_i \in \mathbb{R}^d$. With this each relation type is assigned a similarity value with the similarity function $S_k(E_i,E_j)$. Paper: "Learning Structured Embeddings of Knowledge Bases". AAAI 2011. 
+This model uses a $d$-dimensional vector space to assign each entity in the domain a vector $E_i \in \mathbb{R}^d$. With this each relation type is assigned a similarity value with the similarity function $S_k(E_i,E_j)$. 
+Paper: "Learning Structured Embeddings of Knowledge Bases". AAAI 2011. 
 
 # Semantic Matching Energy [SME (linear, bilinear)]
 Based on the approach of structured embedding, this approach assigns each triplet $(h,r,t)$ a *semantic matching energy* value. This value is computed by a parametrized function $\Epsilon$, where each symbol is mapped to their embedding and then combined in a structural fashion. 
