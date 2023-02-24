@@ -30,6 +30,7 @@ Our list:
 15. RotatE
 16. ConvR
 17. VR-GCN
+18. CTKGC
 
 [List of multiple scoring functions](https://github.com/xinguoxia/KGE)
 [Python implementation of a few functions](https://github.com/thunlp/OpenKE/tree/OpenKE-PyTorch/openke/module/model)
@@ -58,3 +59,6 @@ Given a training set S of triplets $(h, r, t)$, with $h,t$ being entities and $r
 
 # ConvE
 //TODO
+
+# CTKGC
+[Paper](https://link.springer.com/article/10.1007/s10489-021-02438-8)
