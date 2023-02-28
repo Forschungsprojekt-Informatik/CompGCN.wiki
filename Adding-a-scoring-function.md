@@ -23,9 +23,10 @@ class CompGCN_XXXX(CompGCNBase):
 ```
 
 In this class you can add your Score-function in def forward() function.
-It is important to note that output tensor should be a list of percentages of a node being the correct relation.
-In the init function we init the base Class which is CompGCN_Base and us the it to init. our components that are uesed in the scoring function
+In the init function we init the base Class which is CompGCN_Base and us the it to init. our components that are uesed in the scoring function.
+
 In the forward function we implement our scoring function, the output of our scoring function has to be batch_size x num_ent (Number of Entities).
+It is important to note that output tensor should be a list of percentages of a node being the correct relation.
 
 ## Step 2) add your Model in run.py
 Then if you want to train your model / score-function. You have to add your model / score-function, in the function add_model() in the file run.py as follows:
