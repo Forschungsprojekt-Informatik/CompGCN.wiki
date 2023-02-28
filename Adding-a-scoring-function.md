@@ -8,7 +8,9 @@ In the file model.py add the following class at the bottom
 class CompGCN_XXXX(CompGCNBase):  
 	#XXXX = Name of Score-function
    def __init__(self, edge_index, edge_type, params=None):  
-      super(self.__class__, self).__init__(edge_index, edge_type, params.num_rel, params)  
+      super(self.__class__, self).__init__(edge_index, edge_type, params.num_rel, params) 
+      self.drop = torch.nn.Dropout(self.p.hid_drop)
+ 
 
    
    #Documentation
