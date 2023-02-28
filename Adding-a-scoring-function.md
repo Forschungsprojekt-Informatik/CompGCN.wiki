@@ -23,7 +23,7 @@ class CompGCN_XXXX(CompGCNBase):
 ```
 
 In this class you can add your Score-function in def forward() function.
-In the init function we init the base Class which is CompGCN_Base and use the it to init our components that are uesed in the scoring function.
+In the init function we init the base Class which is CompGCN_Base and use the it to init our components that are used in the scoring function.
 
 In the forward function we implement our scoring function, the output of our scoring function has to be batch_size x num_ent (Number of Entities).
 It is important to note that output tensor should be a list of percentages of a node being the correct relation.
