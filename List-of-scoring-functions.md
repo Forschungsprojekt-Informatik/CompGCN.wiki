@@ -60,6 +60,25 @@ Given a training set S of triplets $(h, r, t)$, with $h,t$ being entities and $r
 # ConvE
 //TODO
 
+# ComplEx
+[Code[(https://github.com/thunlp/OpenKE/blob/OpenKE-PyTorch/openke/module/model/ComplEx.py)
+
+# R-GCN
+
+# KBGAN
+
+# ConvKB
+
+# SACN
+
+# HypER
+
+# RotatE
+
+# ConvR
+
+# VR-GCN
+
 # CTKGC
 [Paper](https://link.springer.com/article/10.1007/s10489-021-02438-8)
 [code](https://github.com/mrweiqk/CTKGC)
