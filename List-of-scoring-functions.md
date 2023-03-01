@@ -61,7 +61,8 @@ Given a training set S of triplets $(h, r, t)$, with $h,t$ being entities and $r
 //TODO
 
 # CTKGC
-[Paper](https://link.springer.com/article/10.1007/s10489-021-02438-8)//
+[Paper](https://link.springer.com/article/10.1007/s10489-021-02438-8)
+[code](https://github.com/mrweiqk/CTKGC)
 The scoring Function works by:
 1. Build the Entity-relation matrix by multiplying sub_emb.transpose(1.0) and rel_emb
 2. Then we perform a Convolution on Entity-relation matrix
