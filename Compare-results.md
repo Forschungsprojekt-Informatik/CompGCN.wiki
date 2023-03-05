@@ -22,6 +22,7 @@ Q = Amount of Samples
 
 ## Hits@k
 How many vaild triples are ranked in the top-k positions, high is better
+
 is calculated by:
 - fore each sample (t,r), the rank of the higest vaild triple (t,r,h) is calculated
 - the caclulate the amount of vaild triples beeing in the 1,...,k rank
