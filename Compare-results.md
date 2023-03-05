@@ -11,6 +11,7 @@ Q = Amount of Samples
 
 ## MRR: Mean Reciprocal Rank
 Mean Reciprocal Rank of the highest vaild triple in a samole(h,t) high is better
+
 is calculated by:
 - for each sample (t,r), the rank of the higest ranked vaild triple (t,r,h) is calculated
 - calculate the sum of all the $\frac{1}{rank_i}$ for each sample_i
