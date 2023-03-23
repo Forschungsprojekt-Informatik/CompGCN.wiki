@@ -1,0 +1,27 @@
+-   R-GCN
+	-   [https://link.springer.com/chapter/10.1007/978-3-319-93417-4_38](https://link.springer.com/chapter/10.1007/978-3-319-93417-4_38)
+	-   [https://github.com/tkipf/relational-gcn](https://github.com/tkipf/relational-gcn)
+-   SACN
+	-   [https://ojs.aaai.org//index.php/AAAI/article/view/4164](https://ojs.aaai.org//index.php/AAAI/article/view/4164)
+	-   [https://github.com/JD-AI-Research-Silicon-Valley/SACN](https://github.com/JD-AI-Research-Silicon-Valley/SACN)
+-   KGBAT
+	-   [https://aclanthology.org/P19-1466/](https://aclanthology.org/P19-1466/) 
+	-   [https://github.com/deepakn97/relationPrediction](https://github.com/deepakn97/relationPrediction)
+-   CompGCN
+	-   [https://github.com/malllabiisc/CompGCN](https://github.com/malllabiisc/CompGCN)
+	-   [https://openreview.net/forum?id=BylA_C4tPr](https://openreview.net/forum?id=BylA_C4tPr)
+-   DPMPN
+	-   [https://openreview.net/forum?id=rkeuAhVKvB](https://openreview.net/forum?id=rkeuAhVKvB)
+	-   [https://github.com/netpaladinx/DPMPN](https://github.com/netpaladinx/DPMPN)
+-   EIGAT
+	-   [https://aclanthology.org/2021.findings-acl.115/](https://aclanthology.org/2021.findings-acl.115/)
+	-   [https://github.com/zhouhanhanhan/EIGAT](https://github.com/zhouhanhanhan/EIGAT)
+-   DisenKGAT
+	-   [https://dl.acm.org/doi/10.1145/3459637.3482424](https://dl.acm.org/doi/10.1145/3459637.3482424)  
+	-   [https://github.com/junkangwu/DisenKGAT](https://github.com/junkangwu/DisenKGAT)
+-   KE-GCN
+	-   [https://dl.acm.org/doi/10.1145/3442381.3449925](https://dl.acm.org/doi/10.1145/3442381.3449925)
+	-   [https://github.com/Lee-zix/RE-GCN](https://github.com/Lee-zix/RE-GCN)
+-   NoGE
+	-   [https://dl.acm.org/doi/10.1145/3488560.3502183](https://dl.acm.org/doi/10.1145/3488560.3502183)
+	-   [https://github.com/daiquocnguyen/GNN-NoGE](https://github.com/daiquocnguyen/GNN-NoGE)
