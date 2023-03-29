@@ -37,8 +37,8 @@ Our list:
 
 # Unstructured
 Basically the same as TransE, but without translations and all data is considered mono-relational.
-Pros: Simple and easy to implement
-Cons: Does not capture the semantics of relations
+* Pros: Simple and easy to implement
+* Cons: Does not capture the semantics of relations
 
 # RESCAL
 This model takes the structure of relational data ito account and bases on collective matrix factorization. Data is modelled with triplets $(subject, predicate, object)$, inside a three-way tensor $X$ and each slice $X_k$ is factorized with $X_k = AR_k A^T$ for $k=1,...,m$. $A$ contains the latent-component representatin of the entities in the domain and $R_k$ models the interactions of these components in the $k$-th predicate. [Paper](https://icml.cc/2011/papers/438_icmlpaper.pdf) [Code](https://github.com/thunlp/OpenKE/blob/OpenKE-PyTorch/openke/module/model/RESCAL.py)
@@ -55,18 +55,18 @@ Same vector space approach as SE and SME, but uses matrices isntead of vectors a
 
 # TransE
 Given a training set S of triplets $(h, r, t)$, with $h,t$ being entities and $r$ a relation, this model bases on the idea that roughly $h+r=t$ holds true if $(h,r,t)$ holds, and $h+r$ should be far away otherwise. This comes form the idea that $t$ should be a nearest neighbor of $h+r$. The $r$-labeled embeddings correspond to a translation of the emebddings. [Paper](https://proceedings.neurips.cc/paper/2013/file/1cecc7a77928ca8133fa24680a88d2f9-Paper.pdf) [Code](https://github.com/thunlp/OpenKE/blob/OpenKE-PyTorch/openke/module/model/TransE.py)
-Pros: Efficient and effective in capturing one-to-one relations
-Cons: Does not perform well for one-to-many or many-to-one relations, and can suffer from overfitting
+* Pros: Efficient and effective in capturing one-to-one relations
+* Cons: Does not perform well for one-to-many or many-to-one relations, and can suffer from overfitting
 
 # DistMult
 //TODO
-Pros: Efficient and effective in capturing the semantics of relations, and can handle one-to-many and many-to-one relations
-Cons: Cannot handle compositional relations, and can suffer from overfitting
+* Pros: Efficient and effective in capturing the semantics of relations, and can handle one-to-many and many-to-one relations
+* Cons: Cannot handle compositional relations, and can suffer from overfitting
 
 # ConvE
 //TODO
-Pros: Effective in capturing compositional relations, and can handle multiple relations between entities
-Cons: Computationally expensive, and requires pre-training of a convolutional neural network
+* Pros: Effective in capturing compositional relations, and can handle multiple relations between entities
+* Cons: Computationally expensive, and requires pre-training of a convolutional neural network
 
 # ComplEx
 [Code[(https://github.com/thunlp/OpenKE/blob/OpenKE-PyTorch/openke/module/model/ComplEx.py)
@@ -76,8 +76,8 @@ Cons: Computationally expensive, and requires pre-training of a convolutional ne
 # KBGAN
 
 # ConvKB
-Pros: More computationally efficient than ConvE, and can handle large-scale knowledge graphs
-Cons: Does not perform well for relations with more than two entities, and is sensitive to the quality of the input data
+* Pros: More computationally efficient than ConvE, and can handle large-scale knowledge graphs
+* Cons: Does not perform well for relations with more than two entities, and is sensitive to the quality of the input data
 
 # SACN
 
@@ -100,6 +100,6 @@ The scoring Function works by:
 5. We project our 1D vector onto a candidate objects to obtain the predicted object embedding
 	1. We do 5. for all our entities (candidate objects)
 6. Use the sigmoid function to calculate the score of the object embedding
-Pros: Can handle multiple relations between entities, and can capture the semantics of relations
-Cons: Computationally expensive, and requires pre-training of a knowledge graph convolutional network
+* Pros: Can handle multiple relations between entities, and can capture the semantics of relations
+* Cons: Computationally expensive, and requires pre-training of a knowledge graph convolutional network
 		
