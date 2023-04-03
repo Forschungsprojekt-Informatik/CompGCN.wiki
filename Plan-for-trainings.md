@@ -4,7 +4,7 @@
 |convkb with GCN|! python run.py -name convkb_codex_s_with_GCN_model -score_func convkb -init_dim 128 -gcn_dim 128 -embed_dim 128 -lr 0.001   -data codex-s  -batch 512 -num_filt 3 -gcn_layer 2 | Justus G | |
 |convkb with GCN|! python run.py -name convkb_codex_s_with_GCN_model -score_func convkb -init_dim 128 -gcn_dim 128 -embed_dim 128 -lr 0.05    -data codex-s  -batch 512 -num_filt 3 -gcn_layer 2 | Justus G | |
 |convkb with GCN|! python run.py -name convkb_codex_s_with_GCN_model -score_func convkb -init_dim 256 -gcn_dim 256 -embed_dim 256 -lr ?.????  -data codex-s  -batch 512 -num_filt 3 -gcn_layer 2 | Justus G | |
-|TransE without GCN||Max|  |
+|TransE without GCN|`python run.py -name TransE_codex_s_no_GCN_model -score_func transe -init_dim 256 -embed_dim 256 -data codex-s -disable_gnn_encoder 1 -batch 512 -lr 0.001`|Max||
 |   |   |   |  |
 |   |   |   |  |
 |   |   |   |  |
