@@ -69,7 +69,7 @@ Given a training set S of triplets $(h, r, t)$, with $h,t$ being entities and $r
 * Cons: Computationally expensive, and requires pre-training of a convolutional neural network
 
 # ComplEx
-[Code[(https://github.com/thunlp/OpenKE/blob/OpenKE-PyTorch/openke/module/model/ComplEx.py)
+[Code](https://github.com/thunlp/OpenKE/blob/OpenKE-PyTorch/openke/module/model/ComplEx.py)
 
 # R-GCN
 
