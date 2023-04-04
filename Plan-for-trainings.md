@@ -1,13 +1,13 @@
 |Description|Command to run| Who runs the training|Are the resulting model and logs uploaded to Google Drive|
 |---|---|---|---|
-|TransE without GCN|`python run.py -name TransE_codex_s_no_GCN_model -score_func transe -init_dim 256 -embed_dim 256 -data codex-s -disable_gnn_encoder 1 -batch 512 -lr 0.001`|Max|Yes|
-|Distmult without GCN||Max|  |
-|   |   |   |  |
-|   |   |   |  |
-|   |   |   |  |
-|   |   |   |  |
-|   |   |   |  |
-|   |   |   |  |
-|   |   |   |  |
-|   |   |   |  |
-|   |   |   |  |
+|TransE without GCN      |`python run.py -name TransE_codex_s_no_GCN_model -score_func transe -init_dim 256 -embed_dim 256 -data codex-s -disable_gnn_encoder 1 -batch 512 -lr 0.001`|Max|Yes|
+|Distmult without GCN    ||Max||
+|ConvE without GCN       ||Lukas||
+|ConvKB without GCN      ||Justus||
+|CTKGC without GCN       ||Raphael||
+|Unstructured without GCN||Justus|  |
+||   |   |  |
+||   |   |  |
+||   |   |  |
+||   |   |  |
+||   |   |  |
