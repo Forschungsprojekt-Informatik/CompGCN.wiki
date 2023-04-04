@@ -4,7 +4,7 @@
 |Distmult without GCN    |`python run.py -name DistMult_no_GCN_model -score_func distmult -init_dim 256 -embed_dim 256 -data codex-s -disable_gnn_encoder 1 -batch 512 -lr 0.05`|Max|Yes|
 |ConvE without GCN       ||Lukas||
 |ConvKB without GCN      ||Raphael/Lukas||
-|CTKGC without GCN       ||Raphael||
+|CTKGC without GCN       |`python run.py -name CTKGC_codex_s_no_GCN_model -score_func CTKGC -init_dim 256 -embed_dim 256 -data codex-s -disable_gnn_encoder 1 -batch 512 -lr 0.001`|Raphael||
 |Unstructured without GCN||Max|  |
 ||   |   |  |
 ||   |   |  |
