@@ -76,6 +76,8 @@ Given a training set S of triplets $(h, r, t)$, with $h,t$ being entities and $r
 # KBGAN
 
 # ConvKB
+[Paper](https://aclanthology.org/N18-2053.pdf)
+[Code](https://github.com/daiquocnguyen/ConvKB)
 * Pros: More computationally efficient than ConvE, and can handle large-scale knowledge graphs
 * Cons: Does not perform well for relations with more than two entities, and is sensitive to the quality of the input data
 
