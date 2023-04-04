@@ -2,7 +2,7 @@
 |---|---|---|---|
 |TransE without GCN      |`python run.py -name TransE_codex_s_no_GCN_model -score_func transe -init_dim 256 -embed_dim 256 -data codex-s -disable_gnn_encoder 1 -batch 512 -lr 0.001`|Max|Yes|
 |Distmult without GCN    |`python run.py -name DistMult_no_GCN_model -score_func distmult -init_dim 256 -embed_dim 256 -data codex-s -disable_gnn_encoder 1 -batch 512 -lr 0.05`|Max|Yes|
-|ConvE without GCN       |`! python run.py -name ConvE_without_GCN_model -score_func conve -batch 512 -lr 0.001 -init_dim 256 -embed_dim 256 -data codex-s -disable_gnn_encoder 1 -k_w 16 -k_h 16`|Lukas||
+|ConvE without GCN       |`! python run.py -name ConvE_without_GCN_model -score_func conve -batch 512 -lr 0.001 -init_dim 256 -embed_dim 256 -data codex-s -disable_gnn_encoder 1 -k_w 16 -k_h 16`|Lukas|Yes|
 |ConvKB without GCN      ||Raphael/Lukas||
 |CTKGC without GCN       |`python run.py -name CTKGC_codex_s_no_GCN_model -score_func CTKGC -init_dim 256 -embed_dim 256 -data codex-s -disable_gnn_encoder 1 -batch 512 -lr 0.001`|Raphael|Yes|
 |Unstructured without GCN||Max|  |
