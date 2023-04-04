@@ -6,7 +6,7 @@
 |ConvKB without GCN      ||Raphael/Lukas||
 |CTKGC without GCN       |`python run.py -name CTKGC_codex_s_no_GCN_model -score_func CTKGC -init_dim 256 -embed_dim 256 -data codex-s -disable_gnn_encoder 1 -batch 512 -lr 0.001`|Raphael|Yes|
 |Unstructured without GCN||Max|  |
-||   |   |  |
+|TransE with GCN | python run.py -name TransE_Sub_codex_s_with_GCN_model -score_func transe -opn sub -data codex-s -batch 512 -lr 0.0005 -gcn_layer 2 -init_dim 128 -embed_dim 128 | Alex | No |
 ||   |   |  |
 ||   |   |  |
 ||   |   |  |
