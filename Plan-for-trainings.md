@@ -10,5 +10,5 @@
 |Distmult with GCN |`python run.py -name DistMult_with_GCN_model -score_func distmult -gcn_layer 2 -gcn_dim 256 -init_dim 256 -embed_dim 256 -data codex-s -batch 512 -lr 0.05`| Alex | Yes |
 |ConvE with GCN       |`python run.py -name ConvE_with_GCN_model -score_func conve -batch 512 -lr 0.001 -gcn_layer 2 -gcn_dim 256 -init_dim 256 -embed_dim 256 -data codex-s -k_w 16 -k_h 16`|Alex|Yes|
 |ConvKB with GCN      ||||
-|CTKGC with GCN       |`python run.py -name CTKGC_with_GCN_model -score_func CTKGC -gcn_layer 2 -gcn_dim 256 -init_dim 256 -embed_dim 256 -data codex-s -batch 512 -lr 0.001`| Alex ||
+|CTKGC with GCN       |`python run.py -name CTKGC_with_GCN_model -score_func CTKGC -gcn_layer 2 -gcn_dim 256 -init_dim 256 -embed_dim 256 -data codex-s -batch 512 -lr 0.001`| Alex | Yes |
 |Unstructured without GCN|`python run.py -name Unstructured_with_GCN_model -score_func unstructured -gcn_layer 2 -gcn_dim 256 -init_dim 256 -embed_dim 256 -data codex-s  -batch 512 -lr 0.001`| ||
